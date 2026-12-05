@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="DW Design — Sovereign AI Infrastructure &amp; Governance">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="DW Design — Sovereign AI Infrastructure and Governance. Trust is an architecture.">
   <defs>
-    <radialGradient id="orgglow" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#C6FF3D" stop-opacity="0.09"/>
+    <pattern id="dw-dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#A4AAA7" fill-opacity="0.14"/>
+    </pattern>
+    <radialGradient id="orgglow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#C6FF3D" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#C6FF3D" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1200" height="280" rx="16" fill="#0B0C0D" stroke="#23272B" stroke-width="1.5"/>
-  <rect width="1200" height="280" rx="16" fill="url(#orgglow)"/>
+  <rect width="1200" height="280" rx="14" fill="#0B0C0D" stroke="#262B31" stroke-width="1.5"/>
+  <rect width="1200" height="280" rx="14" fill="url(#dw-dot-grid)"/>
+  <rect width="1200" height="280" rx="14" fill="url(#orgglow)"/>
 
-  <g transform="translate(600, 126)" text-anchor="middle">
-    <text x="-10" y="0" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="2">DW</text>
-    <rect x="52" y="-36" width="16" height="16" rx="2" fill="#C6FF3D"/>
-    <text x="0" y="42" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="9">DESIGN</text>
+  <!-- Swiss architectural framing hairlines -->
+  <line x1="64" y1="0" x2="64" y2="280" stroke="#1D2126" stroke-width="1"/>
+  <line x1="1136" y1="0" x2="1136" y2="280" stroke="#1D2126" stroke-width="1"/>
+  <line x1="64" y1="48" x2="1136" y2="48" stroke="#1D2126" stroke-width="1"/>
+
+  <text x="90" y="31" fill="#8A908D" font-family="ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="2.4">SOVEREIGN AI INFRASTRUCTURE &amp; GOVERNANCE</text>
+  <text x="1110" y="31" text-anchor="end" fill="#C6FF3D" font-family="ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="2">OPEN SOURCE ECOSYSTEM</text>
+
+  <!-- Authentic DW■ DESIGN Mark -->
+  <g transform="translate(600, 134)" text-anchor="middle">
+    <text x="-14" y="0" fill="#FFFFFF" font-family="Inter, 'Segoe UI', system-ui, 'DejaVu Sans', sans-serif" font-size="64" font-weight="800" letter-spacing="2">DW</text>
+    <rect x="54" y="-36" width="16" height="16" rx="2" fill="#C6FF3D"/>
+    <text x="0" y="40" fill="#A4AAA7" font-family="Inter, 'Segoe UI', system-ui, 'DejaVu Sans', sans-serif" font-size="19" font-weight="600" letter-spacing="10">DESIGN</text>
   </g>
 
-  <text x="600" y="226" text-anchor="middle" fill="#D1D5DB" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0.8">Sovereign AI Infrastructure &amp; Governance.  ·  Trust is an architecture.</text>
+  <rect x="572" y="196" width="56" height="2.5" rx="1.25" fill="#C6FF3D"/>
+  <text x="600" y="232" text-anchor="middle" fill="#D1D5DB" font-family="Inter, 'Segoe UI', system-ui, 'DejaVu Sans', sans-serif" font-size="17" font-weight="500" letter-spacing="1.2">Trust is an architecture.</text>
 </svg>
