@@ -15,7 +15,7 @@
 
 | Project | Role | Stack | Status |
 |---|---|---|---|
-| [**`dw-core`**](https://github.com/dw-design-org/dw-core) | **DW CORE (Primary Product)** — Self-hosted governance & control gateway for MCP agents (`Policy Guard`, `Human Approval`, `Flight Recorder`, `Registry & Pinning`, `Shadow Mode`, `Policy Replay`). PyPI: `dw-mcp-core`. | Python `>= 3.11` stdlib + `dw-mcp-guard` | `0.1.0a1` (Alpha) |
+| [**`dw-core`**](https://github.com/dw-design-org/dw-core) | **DW CORE (Primary Product)** — Self-hosted governance & control gateway for MCP agents (`Policy Guard`, `Human Approval`, `Flight Recorder`, `Registry & Pinning`, `Shadow Mode`, `Policy Replay`). PyPI: `dw-mcp-core`. | Python `>= 3.11` stdlib + `dw-mcp-guard` | `0.1.0a2` (Alpha) |
 | [**`dw-mcp-guard`**](https://github.com/dw-design-org/dw-mcp-guard) | **DW MCP Guard (Standalone Security Kernel)** — Zero-dependency fail-closed runtime guard library for MCP servers (`OutputGuard`, `CaMeL-lite` taint tracking, Scoped Bearer / OAuth 2.1, rate limiting, bounded transports). PyPI: `dw-mcp-guard`. | Python `>= 3.11` stdlib only | `1.3.4` |
 
 ---
